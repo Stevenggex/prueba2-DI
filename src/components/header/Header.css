@@ -1,0 +1,35 @@
+.Header {
+    background-color: var(--colorUno);
+}
+
+.titulo_header{
+    color: white;
+    font-family: var(--fuentePrincipal);
+}
+
+.header_ul {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    list-style: none;
+    font-family: var(--fuenteSecundaria);
+}
+
+@media (width >= 768px) {
+    .Header {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin: 0%;
+    }
+
+    .titulo_header{
+        font-size: 15px;
+        font-family: var(--fuentePrincipal);
+    }
+
+    .header_ul{
+        font-family: var(--fuenteSecundaria);
+        font-size: 15px;
+    }
+}

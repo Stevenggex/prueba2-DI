@@ -1,0 +1,20 @@
+.pie_pagina{
+    background-color: var(--colorUno);
+    justify-content: center;
+    align-items: center;
+}
+
+.navegacion{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+@media (width >= 768px){
+    .pie_pagina{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 140px;
+    }
+}

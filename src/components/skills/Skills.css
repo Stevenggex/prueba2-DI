@@ -1,0 +1,31 @@
+.general{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 140px;
+}
+
+.titulo_skill{
+    font-family: var(--fuentePrincipal);
+    font-size: 40px;
+}
+
+.img_div {
+    max-width: 40%;
+    display: flex;
+    justify-content: right;
+    display: none;
+}
+
+.sk{
+    font-size: 20px;
+}
+
+@media (width >= 768px){
+    .img_div{
+        max-width: 40%;
+        display: flex;
+        justify-content: right;
+        display: block;
+    }
+}

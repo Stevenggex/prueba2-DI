@@ -1,0 +1,85 @@
+.Main {
+    background-color: var(--colorUno);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 120rem;
+    width: 100%;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    box-sizing: border-box;
+}
+
+.main_div {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.titulo_main {
+    color: white;
+    width: auto;
+    font-family: var(--fuentePrincipal);
+    font-size: 2.5rem;
+}
+
+.text_main {
+    color: #a0aec0;
+    font-family: var(--fuentePrincipal);
+    font-size: 1rem;
+    line-height: 1.5;
+    max-width: 500px;
+}
+
+.buttons_container {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.btn-login {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-cv {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+.div_img {
+    display: none;
+}
+
+@media (width >= 768px) {
+    .Main {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        min-height: 80vh;
+    }
+
+    .main_div {
+        max-width: 50%;
+    }
+
+    .div_img {
+        max-width: 40%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .div_img img {
+        width: 100%;
+        max-width: 400px;
+    }
+}
